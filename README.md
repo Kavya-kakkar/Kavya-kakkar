@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kavya Kakkar</h1>
-<h3 align="center">A passionate Software Developer from India</h3>
+<h3 align="center">A passionate Software Developer from Bhopal Madhya Pradesh India</h3>
 <img align ="right" alt="coding" width="400" src="https://miro.medium.com/v2/0*ygaHmPjQnVmEApdT.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kavya-kakkar&label=Profile%20views&color=0e75b6&style=flat" alt="kavya-kakkar" /> </p>
