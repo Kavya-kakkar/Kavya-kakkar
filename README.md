@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kavya-kakkar&label=Profile%20views&color=0e75b6&style=flat" alt="kavya-kakkar" /> </p>
 
-- 🌱 I’m currently learning **Django , improving DSA and about Agents & Automation and looking to contribute in open source**
+- 🌱 *Backend-focused developer passionate about AI-driven systems, currently exploring LLMs, agents, and automation while strengthening DSA and contributing to open source.*
 
 - 📫 How to reach me **kavyakakkar234@gmail.com**
 
